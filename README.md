@@ -8,7 +8,7 @@ I build software products end to end and run them in production: mobile apps, ga
 **[Työäly](https://tyoaly.com)**: the outsourced AI team for small and mid-sized companies in Finland. It brings AI into use in a controlled way, automates repetitive work, and reports every month what it delivered. Includes [Gate](https://tyoaly.com/gate/), a decision layer for AI agents: an agent proposes an action, and Gate answers allow, review or deny, with reasons and an audit record.  
 `Python` `Astro` `Svelte` `AWS Lambda` `Amazon Bedrock`
 
-**Wobblume**: a game for phones by MIKS Games, my independent game studio. A water balloon rolls when you tilt the world, fills up on fruit, and waters thirsty plants until they bloom. In development for iOS and Android, coming soon at wobblume.com.  
+**[Wobblume](https://wobblume.com)**: a game for phones by MIKS Games, my independent game studio. A water balloon rolls when you tilt the world, fills up on fruit, and waters thirsty plants until they bloom. In development for iOS and Android, coming soon.  
 `Godot` `GDScript`
 
 **[miks.news](https://miks.news)**: today's top stories from Europe and the world, ranked by how many trusted newsrooms report them, not by clicks. Every 10 minutes it reads over 100 feeds, groups reports of the same event with embeddings, and publishes the site as static pages.  
