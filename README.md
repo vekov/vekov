@@ -1,0 +1,16 @@
+I build software products end to end and run them in production: apps, backends and the infrastructure under them. Most of the code is in private repositories. The products are public.
+
+### Products
+
+**[miks.news](https://miks.news)**: today's top stories from Europe and the world, ranked by how many trusted newsrooms report them, not by clicks. Every 10 minutes it reads over 100 feeds, groups reports of the same event with embeddings, and publishes the site as static pages.  
+`TypeScript` `React` `Next.js` `AWS Lambda` `Amazon Bedrock` `Terraform`
+
+**[miks.tv](https://miks.tv)**: a TV, streaming and sports guide. Listings for selected Bulgarian channels, what is new on the main streaming services in Finland and the UK, and where to watch golf and rugby, with live scores.  
+`JavaScript` `Next.js` `AWS Lambda` `S3` `CloudFront` `Terraform`
+
+**[Työäly](https://tyoaly.com)**: a managed AI service for small and mid-sized companies in Finland. Controlled adoption, clear rules, automation of repetitive work, and a monthly report of what AI delivered.  
+`Astro` `Python` `AWS`
+
+### How I work
+
+Serverless first on AWS (Lambda, S3, CloudFront, DynamoDB), all infrastructure in Terraform, deploys through GitHub Actions. Mobile apps in Flutter, Swift and Kotlin.
