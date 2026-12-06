@@ -2,6 +2,9 @@ I build software products end to end and run them in production: apps, backends 
 
 ### Products
 
+**[Nordplug Energy](https://nordplug.com)**: a free app for Finland with live Nord Pool spot prices in 15-minute resolution, the cheapest hours for your home, and EV trip briefings with live charger heads-ups on the road. On iOS and Android.  
+`Flutter` `Python` `AWS Lambda` `DynamoDB` `API Gateway` `Terraform`
+
 **[miks.news](https://miks.news)**: today's top stories from Europe and the world, ranked by how many trusted newsrooms report them, not by clicks. Every 10 minutes it reads over 100 feeds, groups reports of the same event with embeddings, and publishes the site as static pages.  
 `TypeScript` `React` `Next.js` `AWS Lambda` `Amazon Bedrock` `Terraform`
 
