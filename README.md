@@ -13,7 +13,3 @@ I build software products end to end and run them in production: apps, backends 
 
 **[Työäly](https://tyoaly.com)**: a managed AI service for small and mid-sized companies in Finland. Controlled adoption, clear rules, automation of repetitive work, and a monthly report of what AI delivered.  
 `Astro` `Python` `AWS`
-
-### How I work
-
-Serverless first on AWS (Lambda, S3, CloudFront, DynamoDB), all infrastructure in Terraform, deploys through GitHub Actions. Mobile apps in Flutter, Swift and Kotlin.
