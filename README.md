@@ -8,6 +8,9 @@ I build software products end to end and run them in production: mobile apps, ga
 **[Työäly](https://tyoaly.com)**: the outsourced AI team for small and mid-sized companies in Finland. It brings AI into use in a controlled way, automates repetitive work, and reports every month what it delivered. Includes [Gate](https://tyoaly.com/gate/), a decision layer for AI agents: an agent proposes an action, and Gate answers allow, review or deny, with reasons and an audit record.  
 `Python` `Astro` `Svelte` `AWS Lambda` `Amazon Bedrock`
 
+**[QRE](https://qre.fi)**: Quantum Reliability Engineering, my independent research lab. It asks whether the practice of reliability engineering (testing, monitoring, error budgets, change control) transfers to quantum computing. The first published experiment is a simulation study of a one-character bug that replaces an entangled state with an orthogonal one and leaves the measurement histogram unchanged, and of a three-basis check that reveals it. The first jobs on physical quantum computers have run; their results are not yet published.  
+`Python` `Qiskit` `Astro` `Svelte`
+
 **[Wobblume](https://wobblume.com)**: a game for phones by [MIKS Games](https://miks.games), my independent game studio. A water balloon rolls when you tilt the world, fills up on fruit, and waters thirsty plants until they bloom. In development for iOS and Android, coming soon.  
 `Godot` `GDScript`
 
