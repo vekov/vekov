@@ -1,6 +1,6 @@
 I build software products end to end and run them in production: mobile apps, games, web and AI services, and the infrastructure under them. Most of the code is private. This is what it runs.
 
-### Products
+### Products and research
 
 **[Nordplug Energy](https://nordplug.com)**: a free app for Finland that tracks Nord Pool spot prices in 15-minute resolution, finds the cheapest hours for your home, and briefs EV trips with live charger availability on the road. On the [App Store](https://apps.apple.com/us/app/nordplug-energy/id6746749311) and [Google Play](https://play.google.com/store/apps/details?id=com.nordplug.app).  
 `Flutter` `Python` `AWS Lambda` `DynamoDB` `Terraform`
